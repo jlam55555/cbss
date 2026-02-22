@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Clues By Sam Solver</title>
+  <script src="./cbss.js" defer></script>
+  <style>
+    .result_square {
+	display: inline-block;
+	margin: 5px 5px 0 0;
+    }
+    .result_unknown {
+	background-color: lightgrey;
+    }
+    .result_innocent {
+	background-color: lightgreen;
+    }
+    .result_criminal {
+	background-color: lightpink;
+    }
+  </style>
+</head>
+<body>
+  <h1>Enter a boolean expression using A1, C1, etc. "True" means
+  innocent.</h1>
+  <textarea id="expr_input"></textarea><br>
+  <button id="run_button">Solve!</button>
+  <div id="result_box"></div>
+</body>
+</html>
